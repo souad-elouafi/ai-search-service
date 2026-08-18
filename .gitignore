@@ -15,3 +15,5 @@ chedmed_test_db_backup_29_7_2026.dump
 test_data.sql
 
 test_data.sql
+config.bat
+node_modules
